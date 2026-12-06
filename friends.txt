@@ -13,7 +13,6 @@ sad-volume = 80
 [carmjw]
 code = 4119 0126 5225
 000Willisser000
-0Mieow17
 1Pokepoizu
 aaamalolo
 aaamalololo
