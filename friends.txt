@@ -224,9 +224,11 @@ Roman4103
 
 [pukeehunt]
 code = 6851 7551 5408
+4lex0dr1gues
 Ahlun118
 AndraSemesta
 Bronson2208
+brumcg
 Buzzoff2602
 Danyal2407
 highnz
@@ -265,10 +267,8 @@ KaoruMinagi
 Kjp7700
 LalaJunn
 MingMing2806
-PenBiru
 Rokkuio
 Samuraizak1
-SyifaJ89
 Tadashi07rn
 Trainer11111199
 U9lyKw4n
