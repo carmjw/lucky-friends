@@ -210,7 +210,6 @@ code = 4193 1834 1559
 1OO3
 aaamalololo
 Ahlun118
-Alvin2Wood
 Bree014
 Call0196677594
 CremeBruleeMT
@@ -226,7 +225,6 @@ SyifaJ89
 TrapLordBill
 U9lyKw4n
 Unkenny84
-WCChuan
 
 [i0riytsu]
 code = 8302 9291 6244
@@ -252,13 +250,13 @@ AndraSemesta
 Bronson2208
 brumcg
 Buzzoff2602
-Danyal2407
 highnz
 IrvingTing
 Jeremylim311
 JuliaSandy
 Kjp7700
 Lionaslan1111
+Luiss1a
 Miowmi85
 NaenSid
 OrangeLady6968
@@ -272,6 +270,8 @@ x4mon
 code = 5064 1996 8962
 1OO3
 aaamalolo
+Adima149
+Ahlun118
 ArteCooper
 Avaraith
 BillyDucky
@@ -286,7 +286,6 @@ Jeffery612
 JuroTanaka
 Juvii84
 KaoruMinagi
-Kjp7700
 LalaJunn
 Luiss1a
 MingMing2806
